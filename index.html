@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julia Elert</title>
+  <meta name="description" content="Julia Elert's portfolio is in progress.">
+  <meta name="theme-color" content="#161616">
+  <meta property="og:title" content="Julia Elert">
+  <meta property="og:description" content="Portfolio in progress.">
+  <meta property="og:url" content="https://juliaelert.com/">
+  <link rel="canonical" href="https://juliaelert.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <!-- Letters start white. Clicking one adds the class "filled",
+         which turns it the neutral color. Clicking again undoes it. -->
+    <h1 aria-label="Julia Elert">
+      <span class="line" aria-hidden="true"><span>J</span><span>u</span><span>l</span><span>i</span><span>a</span></span>
+      <span class="line" aria-hidden="true"><span>E</span><span>l</span><span>e</span><span>r</span><span>t</span></span>
+    </h1>
+    <p>My portfolio is a work in progress. Please check back soon.</p>
+  </main>
+  <script>
+    document.querySelector("h1").addEventListener("click", (event) => {
+      if (event.target.matches(".line > span")) event.target.classList.toggle("filled");
+    });
+  </script>
+</body>
+</html>
