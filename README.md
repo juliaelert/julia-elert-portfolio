@@ -1,25 +1,21 @@
-# juliaelert.com
+# Julia Elert's portfolio
 
-Plain HTML and CSS, no build step. Open `index.html` in a browser to preview.
-Every push to `main` updates the live site.
+The source for [juliaelert.com](https://juliaelert.com), Julia Elert's personal portfolio site.
 
-## First-time setup
+The portfolio is still being built. For now the site is a single page with a work in progress message and Julia's name in large letters that change color when clicked.
 
-1. Push this folder to a **public** GitHub repo.
-2. In the repo: Settings > Pages > Deploy from a branch > `main`, `/ (root)` > Save.
-3. On the same page, check that the custom domain is `juliaelert.com`. If not, enter it and save.
-4. In Wix: Domains > the icon next to juliaelert.com > Manage DNS Records.
-   Remove the existing A records for the bare domain and the existing `www` CNAME, then add:
+## How it's made
 
-   | Type  | Host name     | Value                          |
-   | ----- | ------------- | ------------------------------ |
-   | A     | (leave blank) | 185.199.108.153                |
-   | A     | (leave blank) | 185.199.109.153                |
-   | A     | (leave blank) | 185.199.110.153                |
-   | A     | (leave blank) | 185.199.111.153                |
-   | CNAME | www           | YOUR-GITHUB-USERNAME.github.io |
+Plain HTML and CSS with a few lines of JavaScript. There are no dependencies and no build step.
 
-   Leave MX and TXT records alone; email uses them.
-5. DNS changes can take a day or two. Once GitHub's check passes, tick **Enforce HTTPS** in Settings > Pages.
+| File          | What it does                                              |
+| ------------- | --------------------------------------------------------- |
+| `index.html`  | The page content and the script for the clickable letters |
+| `styles.css`  | Layout, type and colors (the colors are at the top)       |
+| `favicon.svg` | Browser tab icon                                          |
+| `fonts/`      | The Young Serif typeface and its license                  |
+| `CNAME`       | Tells GitHub Pages which domain the site uses             |
 
-Keep the `CNAME` file. It tells GitHub which domain this site uses.
+## Making changes
+
+Open `index.html` in a browser to preview. The site is hosted on GitHub Pages, and pushing to `main` updates it.
